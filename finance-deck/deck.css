@@ -151,6 +151,36 @@ h3 { margin: 0; font-size: clamp(1.12rem, 2.06cqw, 1.9rem); line-height: 1.12; l
 }
 .cover-panel li span { color: var(--cyan); font: var(--small)/1 var(--mono); }
 
+.companies .headline h2 { font-size: clamp(1.7rem, 4.4cqw, 4rem); }
+.companies h2 span { color: var(--blue); font-weight: 400; }
+.companies .headline .lead { font-size: clamp(1.06rem, 1.95cqw, 1.7rem); }
+.company-model { color: var(--muted); font-size: var(--detail); }
+.companies .button-row { margin-top: clamp(14px, 2cqw, 26px); }
+.company-records { --space: clamp(13px, 1.7cqw, 24px); font-size: var(--detail); line-height: 1.38; }
+.company-records dt { font-weight: 650; font-size: clamp(1.24rem, 2.15cqw, 1.9rem); letter-spacing: -.03em; }
+.company-ein { color: var(--cyan); font: 550 var(--small)/1.4 var(--mono); margin: 3px 0 7px; }
+.company-records dl > div + div, .company-address {
+  border-top: 1px solid #416479;
+  margin-top: var(--space);
+  padding-top: var(--space);
+}
+.company-address { font-size: var(--small); }
+.company-address span { display: block; color: var(--cyan); font-weight: 650; margin-bottom: 3px; }
+
+@media (max-width: 620px), (min-width: 900px) and (max-height: 660px) {
+  .enhanced .companies .button-row { display: none; }
+  .companies { padding: 15px; }
+  .companies .split { gap: 14px; }
+  .company-records { padding: 14px; --space: 10px; }
+  .company-ein { margin: 1px 0 4px; }
+  .company-model, .company-records { font-size: .96rem; line-height: 1.33; }
+  .companies .headline .lead { font-size: 1rem; }
+}
+@media (min-width: 900px) and (max-height: 660px) {
+  .companies .split { grid-template-columns: 1fr 1fr; gap: 3cqw; }
+  .companies { padding-inline: 3cqw; }
+}
+
 .cards { display: grid; gap: clamp(8px, 1.4cqw, 20px); grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
