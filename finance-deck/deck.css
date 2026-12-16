@@ -728,3 +728,35 @@ dialog::backdrop { background: #091d2cc9; }
 @media (hover: none) {
   .slide :is(h1, h2)[tabindex="-1"]:focus { outline: none; }
 }
+
+/* Keep observed trading PnL distinct from unsettled fee credits. */
+.settlement .headline h2 { max-width: none; font-size: clamp(1.8rem, 3.95cqw, 3.55rem); }
+.settlement .finance-split { grid-template-columns: 1fr 1.04fr; gap: 3cqw; align-items: center; }
+.settlement h3 { font-size: var(--detail); }
+.settlement-market {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px;
+  padding: 1.35cqw; border-radius: 10px; background: var(--navy); color: white;
+}
+.settlement-market h3 { grid-column: 1/-1; font-size: var(--small); color: var(--cyan); }
+.settlement-market strong, .settlement-market b { font-size: clamp(1.1rem, 2.5cqw, 2.2rem); }
+.settlement-totals table { margin-block: 1.2cqw; }
+.settlement-totals td { white-space: nowrap; }
+.settlement-totals dl { border-top: 2px solid var(--line); font-size: var(--small); }
+.settlement-totals dl div { display: flex; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.settlement-totals dd { font-weight: 650; white-space: nowrap; }
+.settlement-info p { color: var(--muted); font-size: var(--detail); line-height: 1.36; margin-top: 5px; }
+.settlement-info h3 + p + h3, .settlement-info .note { margin-top: 1.25cqw; }
+.settlement-info .note { border-left: 3px solid var(--blue); padding-left: 10px; font-size: var(--small); }
+@media (max-width: 720px) {
+  .settlement .finance-split { grid-template-columns: 1fr; gap: 18px; }
+  .settlement-market { padding: 12px; }
+  .settlement-totals table, .settlement-info h3 + p + h3, .settlement-info .note { margin-block: 12px; }
+}
+@media (min-width: 900px) and (min-height: 540px) and (max-height: 630px) {
+  .settlement, #slide-7 { --small: .72rem; --detail: .83rem; gap: 5px; padding-block: 8px; }
+  .settlement .headline h2, #slide-7 .headline h2 { font-size: 1.65rem; }
+  .settlement-info p, #slide-7 .note { line-height: 1.24; }
+  .settlement .finance-split { gap: 12px; }
+  .settlement .headline, #slide-7 .headline { gap: 3px; }
+  #slide-7 .finance-table th, #slide-7 .finance-table td { padding-block: 2px; }
+}

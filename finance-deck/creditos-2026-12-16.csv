@@ -1,0 +1,2 @@
+from_utc,to_utc,opening_usd,inflows_usd,outflows_usd,net_capital_usd,closing_usd,weighted_capital_usd,trading_pnl_before_profit_share_usd,modified_dietz_pct,realized_loss_credit_usd,estimated_missed_profit_credit_usd,pending_fee_credit_usd,pnl_plus_face_value_of_credit_usd,equivalent_pct_including_credit_before_profit_share,scheduled_offset_date
+2026-07-04T23:00:00Z,2026-12-16T21:00:00Z,7187.668300,24609.321420,6904.857791,24892.131929,28497.128500,20726.574394,3604.996571,17.393113,189.290000,552.790000,742.080000,4347.076571,20.973444,2026-12-31
