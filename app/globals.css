@@ -257,3 +257,19 @@ details.card[open] summary { margin-bottom: 12px; }
   flex: 0 0 26px; width: 26px; height: 26px; border-radius: 26px; display: flex; align-items: center; justify-content: center;
   background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 13px;
 }
+
+.trade-table small { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+.history-tabs .tab { min-width: 0; padding-inline: 9px; }
+@media (max-width: 520px) {
+  .history-tabs { flex-wrap: wrap; }
+  .history-tabs .tab { flex: 1 0 27%; }
+  .trade-table :is(th, td) { padding-inline: 3px; }
+  .trade-table th { font-size: 10px; }
+}
+.history-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.history-filters select { flex: 1 1 150px; min-width: 0; padding-inline: 6px; }
+@media (max-width: 360px) {
+  .history-tabs .tab { padding-inline: 3px; font-size: 12px; }
+  .trade-table :is(th,td) { padding-inline: 2px; font-size: 11px; }
+  .trade-table th { font-size: 9px; }
+}

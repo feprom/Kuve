@@ -44,9 +44,9 @@ export function fetchSnaps(sb: SupabaseClient, clientId: string) {
 export function fetchIncome(sb: SupabaseClient, clientId: string, desdeTs?: string) {
   return fetchAll<Record<string, unknown>>((from, to) => {
     let q = sb.from("account_income")
-      .select("income_type, income, ts, symbol")
+      .select("income_type, income, ts, symbol, asset")
       .eq("client_id", clientId)
-      .order("ts", { ascending: true });
+      .order("ts", { ascending: true }).order("tran_id").order("income_type");
     if (desdeTs) q = q.gte("ts", desdeTs);
     return q.range(from, to);
   });
