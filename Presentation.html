@@ -14,8 +14,8 @@
   <link rel="alternate" hreflang="en" href="https://ku-ve.us/Presentation.html">
   <link rel="alternate" hreflang="pt-BR" href="https://ku-ve.us/Presentacao.html">
   <link rel="alternate" hreflang="x-default" href="https://ku-ve.us/">
-  <link rel="stylesheet" href="finance-deck/deck.css?v=companies-20261216">
-  <script src="finance-deck/deck.js?v=locales-20261122" defer></script>
+  <link rel="stylesheet" href="finance-deck/deck.css?v=tour-20261216">
+  <script src="finance-deck/deck.js?v=tour-20261216" defer></script>
   <script src="finance-deck/history-data.js?v=vivo-20261216" defer></script>
   <script src="finance-deck/finance.js?v=vivo-20261216" defer></script>
   <title>Self-Custodied DPF | KUVE Finance</title>
@@ -101,32 +101,64 @@
         </div>
       </div>
     </section>
-    <section class="slide finance-slide" id="slide-2" data-topic="The service">
+    <section class="slide finance-slide tour" id="slide-2" data-topic="Your account">
       <div class="app-intro">
         <div>
           <header class="headline">
-            <p class="kicker">The service</p>
-            <h2 tabindex="-1">Your account, your capital</h2>
-            <p class="lead">A bank term deposit pays an agreed rate. Self-Custodied DPF is the trade name of an automated futures strategy with variable returns and a risk of loss.</p>
+            <p class="kicker">KUVE Finance · App</p>
+            <h2 tabindex="-1">Your account in one app</h2>
+            <p class="lead">Manage the bot in KUVE. Binance holds your funds. You control deposits and withdrawals.</p>
           </header>
-          <dl class="service-points">
-            <div><dt>Binance account</dt><dd>You control deposits and withdrawals. The exchange holds your balance and positions.</dd></div>
-            <div><dt>KUVE bot</dt><dd>The API key allows account queries and futures trading with withdrawals disabled.</dd></div>
-            <div><dt>Private app</dt><dd>View your balance, positions, and performance.</dd></div>
+          <div class="tour-list" role="group" aria-label="Your account">
+            <button type="button" aria-controls="app-screen" aria-pressed="true" data-screen="finance-deck/app-profile.png"><span>01</span><span><b>Profile</b><span class="step-copy">Choose your risk profile, connect Binance with withdrawals disabled and request activation.</span></span></button>
+            <button type="button" aria-controls="app-screen" aria-pressed="false" data-screen="finance-deck/app-dashboard.webp"><span>02</span><span><b>Account</b><span class="step-copy">Check your balance, today’s result and unrealized gains or losses on open positions.</span></span></button>
+            <button type="button" aria-controls="app-screen" aria-pressed="false" data-screen="finance-deck/app-history.png"><span>03</span><span><b>History · Trades</b><span class="step-copy">Review each buy and sell. Closed trades show the result in USDT, the percentage and the fee.</span></span></button>
+            <button type="button" aria-controls="app-screen" aria-pressed="false" data-screen="finance-deck/app-movements.png"><span>04</span><span><b>History · Movements</b><span class="step-copy">Separate transfers from gains, losses, fees and funding. Filter the records and download a CSV.</span></span></button>
+            <button type="button" aria-controls="app-screen" aria-pressed="false" data-screen="finance-deck/app-performance.webp"><span>05</span><span><b>Performance</b><span class="step-copy">Compare your account with the strategy and check its maximum drawdown.</span></span></button>
+          </div>
+          <p class="note">A bank term deposit pays an agreed rate. Self-Custodied DPF is the trade name of an automated futures strategy with variable returns and a risk of loss.</p>
+        </div>
+        <figure class="app-preview" id="app-screen" aria-live="polite">
+          <a class="screen-link" href="finance-deck/app-profile.png" aria-haspopup="dialog" aria-label="Enlarge · Profile">
+              <img src="finance-deck/app-profile.png" alt="Profile" width="780" height="1620">
+              <span>Profile <svg aria-hidden="true"><use href="#icon-fullscreen"></use></svg></span>
+            </a>
+          <figcaption>Screenshots with demo data</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="slide finance-slide review-trade" id="verificar-binance" data-topic="Verify in Binance">
+      <div class="app-intro">
+        <div>
+          <header class="headline">
+            <p class="kicker">Verify in Binance</p>
+            <h2 tabindex="-1">How to verify a closed trade</h2>
+            <p class="lead">Example SOL trade before fees and funding.</p>
+          </header>
+          <dl class="example-fill">
+            <div><dt>Entry</dt><dd>2 SOL at 100 USDT</dd></div>
+            <div><dt>Exit</dt><dd>2 SOL at 103 USDT</dd></div>
+            <div><dt>Result</dt><dd>+6 USDT · +3.00%</dd></div>
           </dl>
+          <dl class="service-points">
+            <div><dt>In KUVE · History → Trades</dt><dd>The sale on November 22 at 14:00 earned 6 USDT on an entry value of 200 USDT. That trade returned +3.00%.</dd></div>
+            <div><dt>In KUVE · Movements</dt><dd>The profit and fee appear separately. A transfer changes your balance without counting as a gain.</dd></div>
+            <div><dt>In Binance · USDⓈ-M Futures</dt><dd>Open Position History. Compare SOLUSDT, closing time and realized PnL. For multiple fills, check each execution in Trade History.</dd></div>
+          </dl>
+          <p class="note">KUVE uses the entry value of the closed quantity. Binance calculates ROI on margin. Records may take time to sync. <a href="https://www.binance.com/en/support/faq/detail/7a2887232b144523b3ba9bde5f8c641d" target="_blank" rel="noopener">Binance guide</a></p>
         </div>
         <figure class="app-preview">
           <div class="app-captures">
-          <a href="finance-deck/app-dashboard.webp" target="_blank" rel="noopener" aria-label="Open the overview screenshot">
-            <img src="finance-deck/app-dashboard.webp" width="780" height="1620" alt="KUVE Finance overview" loading="lazy">
-            <span>Overview</span>
-          </a>
-          <a href="finance-deck/app-performance.webp" target="_blank" rel="noopener" aria-label="Open the performance screenshot">
-            <img src="finance-deck/app-performance.webp" width="780" height="1620" alt="KUVE Finance performance" loading="lazy">
-            <span>Performance</span>
-          </a>
+            <a class="screen-link" href="finance-deck/app-history.png" aria-haspopup="dialog" aria-label="Enlarge · Trades">
+              <img src="finance-deck/app-history.png" alt="Trades" width="780" height="1620">
+              <span>Trades <svg aria-hidden="true"><use href="#icon-fullscreen"></use></svg></span>
+            </a>
+            <a class="screen-link" href="finance-deck/app-movements.png" aria-haspopup="dialog" aria-label="Enlarge · Movements">
+              <img src="finance-deck/app-movements.png" alt="Movements" width="780" height="1620">
+              <span>Movements <svg aria-hidden="true"><use href="#icon-fullscreen"></use></svg></span>
+            </a>
           </div>
-          <figcaption>Spanish-language app screenshots with demo data.</figcaption>
+          <figcaption>Screenshots with demo data</figcaption>
         </figure>
       </div>
     </section>
@@ -486,14 +518,22 @@
     <div class="nav-inner">
       <button class="control" id="previous" type="button" aria-label="Previous"><svg aria-hidden="true"><use href="#icon-prev"></use></svg><span class="nav-label">Previous</span></button>
       <div class="position">
-        <button class="control count" id="slide-count" type="button" aria-label="Slide index" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#icon-index"></use></svg><span class="nav-position">01 / 13</span><span class="mobile-label">Contents</span></button>
-        <progress class="progress" id="progress" value="1" max="13" aria-label="Presentation progress"></progress>
+        <button class="control count" id="slide-count" type="button" aria-label="Slide index" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#icon-index"></use></svg><span class="nav-position">01 / 14</span><span class="mobile-label">Contents</span></button>
+        <progress class="progress" id="progress" value="1" max="14" aria-label="Presentation progress"></progress>
       </div>
       <button class="control" id="next" type="button" aria-label="Next"><span class="nav-label">Next</span><svg aria-hidden="true"><use href="#icon-next"></use></svg></button>
       <a class="control mobile-contact" href="#slide-10" data-slide-link><svg aria-hidden="true"><use href="#icon-mail"></use></svg><span>Contact</span></a>
     </div>
   </nav>
   <p id="deck-status" class="visually-hidden" role="status"></p>
+
+  <dialog id="screen-dialog" aria-labelledby="screen-title">
+    <div class="dialog-head">
+      <h2 id="screen-title">Your account</h2>
+      <form method="dialog"><button class="control" type="submit" aria-label="Close"><svg aria-hidden="true"><use href="#icon-close"></use></svg></button></form>
+    </div>
+    <img alt="" width="780" height="1620">
+  </dialog>
 
   <dialog id="index-dialog" aria-labelledby="index-title">
     <div class="dialog-head">

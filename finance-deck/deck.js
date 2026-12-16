@@ -218,6 +218,30 @@
     document.querySelector("#copy-status").textContent = "";
   });
 
+  const screenDialog = document.querySelector("#screen-dialog");
+  const screenLink = document.querySelector("#app-screen .screen-link");
+  const steps = [...document.querySelectorAll("[data-screen]")];
+  steps.forEach(step => step.addEventListener("click", () => {
+    for (const item of steps) item.setAttribute("aria-pressed", String(item === step));
+    const label = step.querySelector("b").textContent;
+    screenLink.href = step.dataset.screen;
+    screenLink.querySelector("img").src = step.dataset.screen;
+    screenLink.querySelector("img").alt = label;
+    screenLink.querySelector("span").firstChild.textContent = label + " ";
+    screenLink.setAttribute("aria-label", screenLink.getAttribute("aria-label").split(" · ")[0] + " · " + label);
+    if (window.matchMedia("(max-width: 780px)").matches) screenLink.click();
+  }));
+  document.querySelectorAll(".screen-link").forEach(link => link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const img = screenDialog.querySelector("img");
+    img.src = link.href;
+    img.alt = link.querySelector("img").alt;
+    screenDialog.querySelector("h2").textContent = img.alt;
+    screenDialog.showModal();
+    screenDialog.scrollTop = 0;
+  }));
+
   document.documentElement.classList.add("enhanced");
   show(locationIndex());
 })();
